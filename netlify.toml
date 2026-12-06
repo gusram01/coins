@@ -10,4 +10,14 @@
     Content-Encoding = "gzip"
     Content-Type = "application/wasm"
 
-# (Additional rules apply for .js.gz and .symbols.json.gz; refer to)
+[[headers]]
+  for = "/Build/*.js"
+  [headers.values]
+    Content-Encoding = "js"
+    Content-Type = "application/javascript"
+
+[[headers]]
+  for = "/Build/*.js.gz"
+  [headers.values]
+    Content-Encoding = "gzip"
+    Content-Type = "application/javascript"
